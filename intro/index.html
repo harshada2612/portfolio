@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Harshada-portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <nav>
+            <div class="left">Harshada's Portfolio</div>
+            <div class="right">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#projects">Project</a></li>
+                    <li><a href="#contact">contact Me</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="firstsection">
+            <div class="leftsection">Hi,My Name is <span class="purple">Harshada</span>
+                <div>And i am a passionate</div>
+                <div>Web Developer</div>
+                <span id="element"></span>
+            </div>
+            <div class="rightsection">
+                <img src="images/bg.png" alt="web-development image">
+            </div>
+        </section>
+        <hr>
+
+        <section id="about" class="container">
+            <div class="row">
+                <div class="about-col-1">
+                    <img src="images/bg.png">
+                </div>
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>
+                        Hi, I Am Harshada Savale. i am from varul. I am interested in web-development.
+                        looking for opportunities.
+                    </p>
+                    <div class="tab-titles">
+                        <p class="tab-links active-link">Skills</p>
+                        <p class="tab-links">Experience</p>
+                        <p class="tab-links">Education</p>
+                    </div>
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>UI/UX</span><br>Designing Web Interfaces</li>
+                            <li><span>Web Development</span><br>Website Development</li>
+                            <li><span>App Development</span><br>Building Android Apps</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr>
+        <section id="services" class="secondsection">
+            <span class="text-grey">What I can do</span>
+            <h1>services</h1>
+
+            <div class="box">
+                <div class="vertical">
+                    <img class="image-top" src="images\developer.png" alt="developer image">
+                    <div class="vertical-title">
+                        HTML Developer
+                    </div>
+                    <div class="vertical-desc">I am an HTML developer who creates structured and responsive web pages
+                        using HTML, CSS, and basic JavaScript.
+                    </div>
+                </div>
+                <div class="vertical">
+                    <img class="image-top" src="images\developer.png" alt="developer image">
+                    <div class="vertical-title">
+                        front-end developer
+                    </div>
+                    <div class="vertical-desc">I am an HTML developer who creates structured and responsive web pages
+                        using HTML, CSS, and basic JavaScript.
+                    </div>
+                </div>
+                <div class="vertical">
+                    <img class="image-top" src="images\developer.png" alt="developer image">
+                    <div class="vertical-title">
+                        Back-End Developer
+                    </div>
+                    <div class="vertical-desc">I am an HTML developer who creates structured and responsive web pages
+                        using HTML, CSS, and basic JavaScript.
+                    </div>
+                </div>
+                <div class="vertical">
+                    <img class="image-top" src="images\developer.png" alt="developer image">
+                    <div class="vertical-title">
+                        full-stack developer
+                    </div>
+                    <div class="vertical-desc">I am an HTML developer who creates structured and responsive web pages
+                        using HTML, CSS, and basic JavaScript.
+                    </div>
+                </div>
+            </div>
+        </section>
+        <hr>
+        <section id="projects" class="projects">
+            <h2>Projects</h2>
+            <div class="project-container">
+                <div class="card">
+                    <h3>Portfolio Website</h3>
+                    <p>Modern responsive personal portfolio.</p>
+                </div>
+                <div class="card">
+                    <h3>Todo App</h3>
+                    <p>Task manager built using JavaScript.</p>
+                </div>
+                <div class="card">
+                    <h3>Weather App</h3>
+                    <p>Weather forecast using API.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <section id="contact" class="contact">
+            <h2>Any question? Fell free to ask</h2>
+            <form>
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Email" required>
+                <textarea placeholder="Your Message"></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+        </section>
+        <footer>
+            <p>© 2026 My Portfolio | Designed with </p>
+        </footer>
+    </footer>
+    <script src="https://unpkg.com/typed.js@3.0.0/dist/typed.umd.js"></script>
+    <script>
+        var typed = new Typed('#element', {
+            strings: ['<i>web developer', '<i>Technology Enthusiastic', '<i>BCA Student'],
+            typeSpeed: 50,
+        });
+        
+    </script>
+
+</body>
+
+</html>
